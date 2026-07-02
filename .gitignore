@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# TensorFlow / Keras
+*.keras
+*.h5
+*.pb
+saved_model/
+checkpoints/
+
+# Dataset
+dataset/
+datasets/
+train/
+test/
+validation/
+
+# Cache
+.cache/
+
+# Environment Variables
+.env
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Predictions / Outputs
+outputs/
+predictions/
+results/
